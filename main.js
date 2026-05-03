@@ -6,6 +6,10 @@ const reverseString = (str) => {
 console.log("reversed string", reverseString(str));
 
 const arrofNums = [1, 5, 7, 3, 8, 23, 87, 23, 56, 78];
+const numInAsc = [...arrofNums].sort((a, b) => a - b);
+const numInDesc = [...arrofNums].sort((a, b) => b - a);
+console.log("numbers in asc", numInAsc);
+console.log("numbers in desc", numInDesc);
 const arrOfStrings = ["z", "g", "a", "b"];
 const arrOfObjects = [
   {
